@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pulp</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23f28a1c'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%23ffd9a0'/%3E%3C/svg%3E" />
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body data-screen="welcome">
+    <video id="camera" playsinline muted disablepictureinpicture></video>
+    <canvas id="stage"></canvas>
+
+    <header id="hud" hidden>
+      <p><span id="score">0</span></p>
+      <p id="multiplier"></p>
+      <p><span id="time">60</span></p>
+    </header>
+
+    <main id="panel">
+      <h1 id="title">Pulp</h1>
+      <p id="message" aria-live="polite">Slice citrus with your bare hands. Swipe through the fruit and leave the bombs alone.</p>
+      <div id="actions">
+        <button id="use-camera" type="button">Start camera</button>
+        <button id="use-mouse" type="button" class="quiet">Play with a mouse or finger</button>
+      </div>
+      <p id="footnote">Your video stays in this browser tab. Nothing is recorded or uploaded.</p>
+    </main>
+
+    <p id="hint" role="status" hidden>Step back until both hands are in view</p>
+  </body>
+</html>
